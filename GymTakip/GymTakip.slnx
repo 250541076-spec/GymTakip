@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="GymTakip.Entities/GymTakip.Entities.csproj" />
   <Project Path="GymTakip.UI/GymTakip.UI.csproj" />
 </Solution>
