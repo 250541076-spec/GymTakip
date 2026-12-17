@@ -9,6 +9,10 @@ public class Uye : Kisi
     public string Hedef { get; set; } = "";
     public DateTime KayitTarihi { get; set; } = DateTime.Today;
 
+    public int? AntrenorId { get; set; }
+    public Antrenor? Antrenor { get; set; }
+
+
     public int Yas
     {
         get
