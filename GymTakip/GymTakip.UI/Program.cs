@@ -1,5 +1,6 @@
 using GymTakip.DataAccess;
 using GymTakip.Entities;
+using GymTakip.Business;
 namespace GymTakip.UI
 {
     internal static class Program

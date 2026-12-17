@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\GymTakip.DataAccess\GymTakip.DataAccess.csproj" />
+    <ProjectReference Include="..\GymTakip.Business\GymTakip.Business.csproj" />
   </ItemGroup>
 
 </Project>
