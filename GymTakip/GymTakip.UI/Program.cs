@@ -1,4 +1,5 @@
 using GymTakip.DataAccess;
+using GymTakip.Entities;
 namespace GymTakip.UI
 {
     internal static class Program
@@ -15,7 +16,16 @@ namespace GymTakip.UI
             using (var db = new GymContext())
             {
                 db.Database.EnsureCreated();
-                MessageBox.Show($"Veritabanı hazır. Üye sayısı: {db.Uyeler.Count()}");
+                if (!db.Paketler.Any())
+                {
+                    db.Paketler.Add(new Paket { Ad = "1 Aylık", SureAy = 1, HaftalikGun = 3, Fiyat = 2000 });
+                    db.Paketler.Add(new Paket { Ad = "3 Aylık", SureAy = 3, HaftalikGun = 3, Fiyat = 5000 });
+                    db.Paketler.Add(new Paket { Ad = "6 Aylık", SureAy = 6, HaftalikGun = 6, Fiyat = 8000 });
+                    db.Paketler.Add(new Paket { Ad = "12 Aylık", SureAy = 12, HaftalikGun = 6, Fiyat = 12000 });
+
+                    db.SaveChanges();
+                }
+                MessageBox.Show($"Paket sayısı: {db.Paketler.Count()}");
             }
             Application.Run(new Form1());
         }
