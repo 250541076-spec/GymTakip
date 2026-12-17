@@ -1,3 +1,4 @@
+using GymTakip.DataAccess;
 namespace GymTakip.UI
 {
     internal static class Program
@@ -11,6 +12,11 @@ namespace GymTakip.UI
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+            using (var db = new GymContext())
+            {
+                db.Database.EnsureCreated();
+                MessageBox.Show($"Veritabanı hazır. Üye sayısı: {db.Uyeler.Count()}");
+            }
             Application.Run(new Form1());
         }
     }
