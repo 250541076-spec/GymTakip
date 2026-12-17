@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="GymTakip.Business/GymTakip.Business.csproj" Id="84bceea6-8509-40f9-aa62-45074f7e2efa" />
   <Project Path="GymTakip.DataAccess/GymTakip.DataAccess.csproj" Id="e68101cb-b353-48f6-b785-13595da4075c" />
   <Project Path="GymTakip.Entities/GymTakip.Entities.csproj" />
   <Project Path="GymTakip.UI/GymTakip.UI.csproj" />

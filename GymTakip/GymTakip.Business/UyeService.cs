@@ -1,0 +1,26 @@
+﻿using GymTakip.DataAccess;
+using GymTakip.Entities;
+
+namespace GymTakip.Business;
+
+public class UyeService
+{
+    public void Ekle(Uye uye)
+    {
+        Dogrula(uye);
+
+        using var db = new GymContext();
+        db.Uyeler.Add(uye);
+        db.SaveChanges();
+    }
+
+    private void Dogrula(Uye uye)
+    {
+        if (string.IsNullOrWhiteSpace(uye.Ad))
+            throw new ArgumentException("Ad boş olamaz.");
+        if (string.IsNullOrWhiteSpace(uye.Soyad))
+            throw new ArgumentException("Soyad boş olamaz.");
+        if (uye.Telefon.Length != 11)
+            throw new ArgumentException("Telefon 11 haneli olmalı.");
+    }
+}   
