@@ -12,10 +12,11 @@ public class Uyelik
     public DateTime BaslangicTarihi { get; set; } = DateTime.Today;
     public DateTime BitisTarihi { get; set; }
     public decimal Ucret { get; set; }
+    public List<Odeme> Odemeler { get; set; } = new();
 
-    public bool AktifMi => BaslangicTarihi <= DateTime.Today && BitisTarihi >=
+    public decimal KalanBorc => Ucret - Odemeler.Sum(o => o.Tutar);
 
- DateTime.Today;
+    public bool AktifMi => BaslangicTarihi <= DateTime.Today && BitisTarihi >= DateTime.Today;
 }
 
 
