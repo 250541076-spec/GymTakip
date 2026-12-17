@@ -25,7 +25,6 @@ namespace GymTakip.UI
 
                     db.SaveChanges();
                 }
-                MessageBox.Show($"Paket sayısı: {db.Paketler.Count()}");
             }
             Application.Run(new Form1());
         }
