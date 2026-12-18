@@ -13,6 +13,12 @@ public class UyeService
         db.Uyeler.Add(uye);
         db.SaveChanges();
     }
+   
+    public List<Uye> Listele()
+    {
+        using var db = new GymContext();
+        return db.Uyeler.ToList();
+    }
 
     private void Dogrula(Uye uye)
     {

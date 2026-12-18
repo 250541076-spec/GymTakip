@@ -27,6 +27,7 @@ namespace GymTakip.UI
                     db.SaveChanges();
                 }
             }
+            DevExpress.LookAndFeel.UserLookAndFeel.Default.SetSkinStyle(DevExpress.LookAndFeel.SkinStyle.WXI);
             Application.Run(new Form1());
         }
     }
