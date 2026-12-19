@@ -28,5 +28,10 @@ public class UyeService
             throw new ArgumentException("Soyad boş olamaz.");
         if (uye.Telefon.Length != 11)
             throw new ArgumentException("Telefon 11 haneli olmalı.");
+        if (uye.Yas < 10)
+            throw new ArgumentException("Üye en az 10 yaşında olmalı.");
+        if (uye.Yas > 100)
+            throw new ArgumentException("Geçerli bir doğum tarihi seçin");
+            
     }
 }   

@@ -5,6 +5,9 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using GymTakip.Business;
+using GymTakip.Entities;
+using DevExpress.XtraEditors;
 
 namespace GymTakip.UI
 {
@@ -15,6 +18,26 @@ namespace GymTakip.UI
             InitializeComponent();
         }
 
-     
+        private void btnKaydet_Click(object sender, EventArgs e)
+        {
+            var uye = new Uye
+            {
+                Ad = txtAd.Text,
+                Soyad = txtSoyad.Text,
+                Telefon = txtTelefon.Text,
+                DogumTarihi = dtDogumTarihi.DateTime
+            };
+
+            try
+            {
+                new UyeService().Ekle(uye);
+                XtraMessageBox.Show("Üye eklendi.");
+                Close();
+            }
+            catch (ArgumentException ex)
+            {
+                XtraMessageBox.Show(ex.Message, "Hata");
+            }
+        }
     }
 }

@@ -114,6 +114,7 @@
             btnKaydet.Size = new Size(75, 23);
             btnKaydet.TabIndex = 9;
             btnKaydet.Text = "Kaydet";
+            btnKaydet.Click += btnKaydet_Click;
             // 
             // UyeEkleForm
             // 
