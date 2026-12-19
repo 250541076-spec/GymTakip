@@ -71,6 +71,7 @@
             btnYeniUye.Size = new Size(75, 23);
             btnYeniUye.TabIndex = 3;
             btnYeniUye.Text = "Yeni Üye";
+            btnYeniUye.Click += btnYeniUye_Click;
             // 
             // Form1
             // 
