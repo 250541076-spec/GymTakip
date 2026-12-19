@@ -94,6 +94,5 @@
         private DevExpress.XtraGrid.Views.Grid.GridView gridView1;
         private DevExpress.XtraEditors.PanelControl panelControl1;
         private DevExpress.XtraEditors.SimpleButton btnYeniUye;
-        private DevExpress.XtraEditors.SimpleButton simpleButton1;
     }
 }

@@ -15,9 +15,6 @@ namespace GymTakip.UI
             InitializeComponent();
         }
 
-        private void dateEdit2_EditValueChanged(object sender, EventArgs e)
-        {
-
-        }
+     
     }
 }

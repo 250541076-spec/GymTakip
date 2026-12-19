@@ -150,9 +150,7 @@
         private DevExpress.XtraEditors.LabelControl labelControl3;
         private DevExpress.XtraEditors.TextEdit txtTelefon;
         private DevExpress.XtraEditors.LabelControl labelControl4;
-        private DevExpress.XtraEditors.TextEdit txtDogumTarihi;
         private DevExpress.XtraEditors.DateEdit dtDogumTarihi;
         private DevExpress.XtraEditors.SimpleButton btnKaydet;
-        private DevExpress.XtraEditors.DateEdit dateEdit2;
     }
 }
