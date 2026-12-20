@@ -9,8 +9,26 @@ namespace GymTakip.UI
         {
             InitializeComponent();
             gridControl1.DataSource = new UyeService().Listele();
+            TabloyuDuzenle();
         }
 
+        private void TabloyuDuzenle()
+        {
+            gridView1.OptionsBehavior.Editable = false;
+            gridView1.OptionsView.EnableAppearanceEvenRow = true;
+
+            gridView1.Columns["Id"].Visible = false;
+            gridView1.Columns["DogumTarihi"].Caption = "Doğum Tarihi";
+            gridView1.Columns["Antrenor"].Visible = false;
+            gridView1.Columns["AntrenorId"].Visible = false;
+            gridView1.Columns["AdSoyad"].Visible = false;
+            gridView1.Columns["KayitTarihi"].Caption = "Kayıt Tarihi";
+            gridView1.Columns["Yas"].Caption = "Yaş";
+
+            gridView1.Columns["Ad"].VisibleIndex = 0;
+            gridView1.Columns["Soyad"].VisibleIndex = 1;
+            gridView1.Columns["Telefon"].VisibleIndex = 2;
+        }
 
 
         private void btnYeniUye_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
