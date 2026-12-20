@@ -43,7 +43,13 @@ public class UyeService
         if (uye.Yas < 10)
             throw new ArgumentException("Üye en az 10 yaşında olmalı.");
         if (uye.Yas > 100)
-            throw new ArgumentException("Geçerli bir doğum tarihi seçin");
-            
+            throw new ArgumentException("Geçerli bir doğum tarihi seçin.");
+        if (string.IsNullOrWhiteSpace(uye.Cinsiyet))
+            throw new ArgumentException("Cinsiyet boş olamaz.");
+        if (uye.Boy < 100 || uye.Boy > 250)
+            throw new ArgumentException("Boy 100-250 cm arasında olmalı.");
+        if (uye.Kilo < 30 || uye.Kilo > 250)
+            throw new ArgumentException("Kilo 30-250 kg arasında olmalı.");
+
     }
 }   

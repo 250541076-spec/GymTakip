@@ -25,7 +25,12 @@ namespace GymTakip.UI
                 Ad = txtAd.Text,
                 Soyad = txtSoyad.Text,
                 Telefon = txtTelefon.Text,
-                DogumTarihi = dtDogumTarihi.DateTime
+                DogumTarihi = dtDogumTarihi.DateTime,
+                Email = txtEmail.Text,
+                Boy = (double)spnBoy.Value,
+                Kilo = (double)spnKilo.Value,
+                Cinsiyet = cmbCinsiyet.Text,
+                Hedef = cmbHedef.Text,
             };
 
             try
