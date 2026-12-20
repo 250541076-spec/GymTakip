@@ -1,7 +1,7 @@
 using GymTakip.Business;
 namespace GymTakip.UI
 {
-    public partial class Form1 : DevExpress.XtraEditors.XtraForm
+    public partial class Form1 : DevExpress.XtraBars.Ribbon.RibbonForm
     {
         public Form1()
         {
@@ -9,12 +9,13 @@ namespace GymTakip.UI
             gridControl1.DataSource = new UyeService().Listele();
         }
 
-        private void btnYeniUye_Click(object sender, EventArgs e)
+       
+
+        private void btnYeniUye_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
         {
             var form = new UyeEkleForm();
             form.ShowDialog();
             gridControl1.DataSource = new UyeService().Listele();
-
         }
     }
 }
