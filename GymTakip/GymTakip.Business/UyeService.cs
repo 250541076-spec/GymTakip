@@ -13,7 +13,19 @@ public class UyeService
         db.Uyeler.Add(uye);
         db.SaveChanges();
     }
-   
+
+    public void Sil(int id)
+    {
+        using var db = new GymContext();
+        var uye = db.Uyeler.Find(id);
+
+        if (uye == null)
+            throw new ArgumentException("Üye bulunamadı.");
+
+        db.Uyeler.Remove(uye);
+        db.SaveChanges();
+    }
+
     public List<Uye> Listele()
     {
         using var db = new GymContext();
