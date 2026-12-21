@@ -35,9 +35,13 @@
             btnYeniUye = new DevExpress.XtraBars.BarButtonItem();
             btnGuncelle = new DevExpress.XtraBars.BarButtonItem();
             btnSil = new DevExpress.XtraBars.BarButtonItem();
+            btnUyelikler = new DevExpress.XtraBars.BarButtonItem();
+            btnOnizle = new DevExpress.XtraBars.BarButtonItem();
+            btnPdf = new DevExpress.XtraBars.BarButtonItem();
+            btnExcel = new DevExpress.XtraBars.BarButtonItem();
             ribbonPage1 = new DevExpress.XtraBars.Ribbon.RibbonPage();
             ribbonPageGroup1 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
-            btnUyelikler = new DevExpress.XtraBars.BarButtonItem();
+            ribbonPageGroup2 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
             ((System.ComponentModel.ISupportInitialize)gridControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ribbonControl1).BeginInit();
@@ -61,9 +65,9 @@
             // ribbonControl1
             // 
             ribbonControl1.ExpandCollapseItem.Id = 0;
-            ribbonControl1.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbonControl1.ExpandCollapseItem, btnYeniUye, btnGuncelle, btnSil, btnUyelikler });
+            ribbonControl1.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbonControl1.ExpandCollapseItem, btnYeniUye, btnGuncelle, btnSil, btnUyelikler, btnOnizle, btnPdf, btnExcel });
             ribbonControl1.Location = new Point(0, 0);
-            ribbonControl1.MaxItemId = 5;
+            ribbonControl1.MaxItemId = 8;
             ribbonControl1.Name = "ribbonControl1";
             ribbonControl1.Pages.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPage[] { ribbonPage1 });
             ribbonControl1.Size = new Size(917, 158);
@@ -95,9 +99,45 @@
             btnSil.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             btnSil.ItemClick += btnSil_ItemClick;
             // 
+            // btnUyelikler
+            // 
+            btnUyelikler.Caption = "Üyelikler";
+            btnUyelikler.Id = 4;
+            btnUyelikler.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnUyelikler.ImageOptions.SvgImage");
+            btnUyelikler.Name = "btnUyelikler";
+            btnUyelikler.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnUyelikler.ItemClick += btnUyelikler_ItemClick;
+            // 
+            // btnOnizle
+            // 
+            btnOnizle.Caption = "Önizle";
+            btnOnizle.Id = 5;
+            btnOnizle.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnOnizle.ImageOptions.SvgImage");
+            btnOnizle.Name = "btnOnizle";
+            btnOnizle.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnOnizle.ItemClick += btnOnizle_ItemClick;
+            // 
+            // btnPdf
+            // 
+            btnPdf.Caption = "PDF";
+            btnPdf.Id = 6;
+            btnPdf.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnPdf.ImageOptions.SvgImage");
+            btnPdf.Name = "btnPdf";
+            btnPdf.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnPdf.ItemClick += btnPdf_ItemClick;
+            // 
+            // btnExcel
+            // 
+            btnExcel.Caption = "Excel";
+            btnExcel.Id = 7;
+            btnExcel.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnExcel.ImageOptions.SvgImage");
+            btnExcel.Name = "btnExcel";
+            btnExcel.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnExcel.ItemClick += btnExcel_ItemClick;
+            // 
             // ribbonPage1
             // 
-            ribbonPage1.Groups.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPageGroup[] { ribbonPageGroup1 });
+            ribbonPage1.Groups.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPageGroup[] { ribbonPageGroup1, ribbonPageGroup2 });
             ribbonPage1.Name = "ribbonPage1";
             ribbonPage1.Text = "Üyeler";
             // 
@@ -110,14 +150,13 @@
             ribbonPageGroup1.Name = "ribbonPageGroup1";
             ribbonPageGroup1.Text = "İşlemler";
             // 
-            // btnUyelikler
+            // ribbonPageGroup2
             // 
-            btnUyelikler.Caption = "Üyelikler";
-            btnUyelikler.Id = 4;
-            btnUyelikler.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnUyelikler.ImageOptions.SvgImage");
-            btnUyelikler.Name = "btnUyelikler";
-            btnUyelikler.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
-            btnUyelikler.ItemClick += btnUyelikler_ItemClick;
+            ribbonPageGroup2.ItemLinks.Add(btnOnizle);
+            ribbonPageGroup2.ItemLinks.Add(btnPdf);
+            ribbonPageGroup2.ItemLinks.Add(btnExcel);
+            ribbonPageGroup2.Name = "ribbonPageGroup2";
+            ribbonPageGroup2.Text = "ribbonPageGroup2";
             // 
             // Form1
             // 
@@ -146,5 +185,9 @@
         private DevExpress.XtraBars.BarButtonItem btnGuncelle;
         private DevExpress.XtraBars.BarButtonItem btnSil;
         private DevExpress.XtraBars.BarButtonItem btnUyelikler;
+        private DevExpress.XtraBars.BarButtonItem btnOnizle;
+        private DevExpress.XtraBars.BarButtonItem btnPdf;
+        private DevExpress.XtraBars.BarButtonItem btnExcel;
+        private DevExpress.XtraBars.Ribbon.RibbonPageGroup ribbonPageGroup2;
     }
 }
