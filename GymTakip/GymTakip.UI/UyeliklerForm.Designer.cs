@@ -35,6 +35,7 @@
             ribbonPageGroup1 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
             gridControl1 = new DevExpress.XtraGrid.GridControl();
             gridView1 = new DevExpress.XtraGrid.Views.Grid.GridView();
+            btnOdemeAl = new DevExpress.XtraBars.BarButtonItem();
             ((System.ComponentModel.ISupportInitialize)ribbonControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
@@ -43,9 +44,9 @@
             // ribbonControl1
             // 
             ribbonControl1.ExpandCollapseItem.Id = 0;
-            ribbonControl1.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbonControl1.ExpandCollapseItem, btnYeniUyelik });
+            ribbonControl1.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbonControl1.ExpandCollapseItem, btnYeniUyelik, btnOdemeAl });
             ribbonControl1.Location = new Point(0, 0);
-            ribbonControl1.MaxItemId = 2;
+            ribbonControl1.MaxItemId = 3;
             ribbonControl1.Name = "ribbonControl1";
             ribbonControl1.Pages.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPage[] { ribbonPage1 });
             ribbonControl1.Size = new Size(798, 158);
@@ -68,6 +69,7 @@
             // ribbonPageGroup1
             // 
             ribbonPageGroup1.ItemLinks.Add(btnYeniUyelik);
+            ribbonPageGroup1.ItemLinks.Add(btnOdemeAl);
             ribbonPageGroup1.Name = "ribbonPageGroup1";
             ribbonPageGroup1.Text = "İşlemler";
             // 
@@ -86,6 +88,15 @@
             // 
             gridView1.GridControl = gridControl1;
             gridView1.Name = "gridView1";
+            // 
+            // btnOdemeAl
+            // 
+            btnOdemeAl.Caption = "Ödeme al";
+            btnOdemeAl.Id = 2;
+            btnOdemeAl.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnOdemeAl.ImageOptions.SvgImage");
+            btnOdemeAl.Name = "btnOdemeAl";
+            btnOdemeAl.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnOdemeAl.ItemClick += barButtonItem1_ItemClick;
             // 
             // UyeliklerForm
             // 
@@ -114,5 +125,6 @@
         private DevExpress.XtraBars.BarButtonItem btnYeniUyelik;
         private DevExpress.XtraGrid.GridControl gridControl1;
         private DevExpress.XtraGrid.Views.Grid.GridView gridView1;
+        private DevExpress.XtraBars.BarButtonItem btnOdemeAl;
     }
 }

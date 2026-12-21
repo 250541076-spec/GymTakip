@@ -5,6 +5,8 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using GymTakip.Entities;
+using DevExpress.XtraEditors;
 using GymTakip.Business;
 namespace GymTakip.UI
 {
@@ -49,6 +51,25 @@ namespace GymTakip.UI
         private void btnYeniUyelik_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
         {
             var form = new UyelikEkleForm();
+            form.ShowDialog();
+            gridControl1.DataSource = new UyelikService().Listele();
+        }
+
+        private void barButtonItem1_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
+        {
+            var uyelik = gridView1.GetFocusedRow() as Uyelik;
+            if (uyelik == null)
+            {
+                XtraMessageBox.Show("Önce bir üyelik seçin.");
+                return;
+            }
+            if (uyelik.KalanBorc == 0)
+            {
+                XtraMessageBox.Show("Bu üyeliğin borcu yok.");
+                return;
+            }
+
+            var form = new OdemeEkleForm(uyelik);
             form.ShowDialog();
             gridControl1.DataSource = new UyelikService().Listele();
         }
