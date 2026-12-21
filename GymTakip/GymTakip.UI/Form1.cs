@@ -54,5 +54,19 @@ namespace GymTakip.UI
                 gridControl1.DataSource = new UyeService().Listele();
             }
         }
+
+        private void btnGuncelle_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
+        {
+            var uye = gridView1.GetFocusedRow() as Uye;
+            if (uye == null)
+            {
+                XtraMessageBox.Show("Önce tablodan bir üye seçin.");
+                return;
+            }
+
+            var form = new UyeEkleForm(uye);
+            form.ShowDialog();
+            gridControl1.DataSource = new UyeService().Listele();
+        }
     }
 }

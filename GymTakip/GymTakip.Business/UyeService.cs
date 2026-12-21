@@ -14,6 +14,15 @@ public class UyeService
         db.SaveChanges();
     }
 
+    public void Guncelle(Uye uye)
+    {
+        Dogrula(uye);
+
+        using var db = new GymContext();
+        db.Uyeler.Update(uye);
+        db.SaveChanges();
+    }
+
     public void Sil(int id)
     {
         using var db = new GymContext();
@@ -25,7 +34,6 @@ public class UyeService
         db.Uyeler.Remove(uye);
         db.SaveChanges();
     }
-
     public List<Uye> Listele()
     {
         using var db = new GymContext();

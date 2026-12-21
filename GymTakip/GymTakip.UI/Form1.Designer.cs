@@ -83,6 +83,7 @@
             btnGuncelle.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnGuncelle.ImageOptions.SvgImage");
             btnGuncelle.Name = "btnGuncelle";
             btnGuncelle.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnGuncelle.ItemClick += btnGuncelle_ItemClick;
             // 
             // btnSil
             // 

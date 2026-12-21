@@ -13,9 +13,26 @@ namespace GymTakip.UI
 {
     public partial class UyeEkleForm : DevExpress.XtraEditors.XtraForm
     {
+        private Uye? _duzenlenecek;
         public UyeEkleForm()
         {
             InitializeComponent();
+        }
+
+        public UyeEkleForm(Uye uye) : this()
+        {
+            _duzenlenecek = uye;
+            Text = "Üye Güncelle";
+
+            txtAd.Text = uye.Ad;
+            txtSoyad.Text = uye.Soyad;
+            txtTelefon.Text = uye.Telefon;
+            txtEmail.Text = uye.Email;
+            cmbCinsiyet.Text = uye.Cinsiyet;
+            cmbHedef.Text = uye.Hedef;
+            dtDogumTarihi.DateTime = uye.DogumTarihi;
+            spnBoy.Value = (decimal)uye.Boy;
+            spnKilo.Value = (decimal)uye.Kilo;
         }
 
         private void btnKaydet_Click(object sender, EventArgs e)
@@ -35,8 +52,17 @@ namespace GymTakip.UI
 
             try
             {
-                new UyeService().Ekle(uye);
-                XtraMessageBox.Show("Üye eklendi.");
+                if (_duzenlenecek == null)
+                {
+                    new UyeService().Ekle(uye);
+                }
+                else
+                {
+                    uye.Id = _duzenlenecek.Id;
+                    uye.KayitTarihi = _duzenlenecek.KayitTarihi;
+                    new UyeService().Guncelle(uye);
+                }
+                XtraMessageBox.Show("Kaydedildi.");
                 Close();
             }
             catch (ArgumentException ex)
