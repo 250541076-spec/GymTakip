@@ -73,5 +73,36 @@ namespace GymTakip.UI
             form.ShowDialog();
             gridControl1.DataSource = new UyelikService().Listele();
         }
+
+        private void btnOnizle_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
+        {
+            gridControl1.ShowRibbonPrintPreview();
+        }
+
+        private void btnPdf_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
+        {
+            var dlg = new SaveFileDialog();
+            dlg.Filter = "PDF Dosyası|*.pdf";
+            dlg.FileName = "Uyelikler.pdf";
+
+            if (dlg.ShowDialog() == DialogResult.OK)
+            {
+                gridControl1.ExportToPdf(dlg.FileName);
+                XtraMessageBox.Show("PDF kaydedildi.");
+            }
+        }
+
+        private void btnExcel_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
+        {
+            var dlg = new SaveFileDialog();
+            dlg.Filter = "Excel Dosyası|*.xlsx";
+            dlg.FileName = "Uyelikler.xlsx";
+
+            if (dlg.ShowDialog() == DialogResult.OK)
+            {
+                gridControl1.ExportToXlsx(dlg.FileName);
+                XtraMessageBox.Show("Excel kaydedildi.");
+            }
+        }
     }
 }
