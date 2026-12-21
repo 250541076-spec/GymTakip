@@ -17,6 +17,9 @@ public class Uyelik
     public decimal KalanBorc => Ucret - Odemeler.Sum(o => o.Tutar);
 
     public bool AktifMi => BaslangicTarihi <= DateTime.Today && BitisTarihi >= DateTime.Today;
+
+    public string UyeAdSoyad => Uye?.AdSoyad ?? "";
+    public string PaketAd => Paket?.Ad ?? "";
 }
 
 
