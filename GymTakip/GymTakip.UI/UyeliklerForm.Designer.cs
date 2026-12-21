@@ -30,9 +30,9 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(UyeliklerForm));
             ribbonControl1 = new DevExpress.XtraBars.Ribbon.RibbonControl();
+            btnYeniUyelik = new DevExpress.XtraBars.BarButtonItem();
             ribbonPage1 = new DevExpress.XtraBars.Ribbon.RibbonPage();
             ribbonPageGroup1 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
-            btnYeniUyelik = new DevExpress.XtraBars.BarButtonItem();
             gridControl1 = new DevExpress.XtraGrid.GridControl();
             gridView1 = new DevExpress.XtraGrid.Views.Grid.GridView();
             ((System.ComponentModel.ISupportInitialize)ribbonControl1).BeginInit();
@@ -50,6 +50,15 @@
             ribbonControl1.Pages.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPage[] { ribbonPage1 });
             ribbonControl1.Size = new Size(798, 158);
             // 
+            // btnYeniUyelik
+            // 
+            btnYeniUyelik.Caption = "Yeni Üyelik";
+            btnYeniUyelik.Id = 1;
+            btnYeniUyelik.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnYeniUyelik.ImageOptions.SvgImage");
+            btnYeniUyelik.Name = "btnYeniUyelik";
+            btnYeniUyelik.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnYeniUyelik.ItemClick += btnYeniUyelik_ItemClick;
+            // 
             // ribbonPage1
             // 
             ribbonPage1.Groups.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPageGroup[] { ribbonPageGroup1 });
@@ -61,14 +70,6 @@
             ribbonPageGroup1.ItemLinks.Add(btnYeniUyelik);
             ribbonPageGroup1.Name = "ribbonPageGroup1";
             ribbonPageGroup1.Text = "İşlemler";
-            // 
-            // btnYeniUyelik
-            // 
-            btnYeniUyelik.Caption = "Yeni Üyelik";
-            btnYeniUyelik.Id = 1;
-            btnYeniUyelik.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnYeniUyelik.ImageOptions.SvgImage");
-            btnYeniUyelik.Name = "btnYeniUyelik";
-            btnYeniUyelik.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
             // gridControl1
             // 

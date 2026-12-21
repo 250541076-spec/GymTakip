@@ -68,5 +68,10 @@ namespace GymTakip.UI
             form.ShowDialog();
             gridControl1.DataSource = new UyeService().Listele();
         }
+
+        private void btnUyelikler_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
+        {
+            new UyeliklerForm().ShowDialog();
+        }
     }
 }

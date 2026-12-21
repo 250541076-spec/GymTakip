@@ -37,6 +37,7 @@
             btnSil = new DevExpress.XtraBars.BarButtonItem();
             ribbonPage1 = new DevExpress.XtraBars.Ribbon.RibbonPage();
             ribbonPageGroup1 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
+            btnUyelikler = new DevExpress.XtraBars.BarButtonItem();
             ((System.ComponentModel.ISupportInitialize)gridControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ribbonControl1).BeginInit();
@@ -60,9 +61,9 @@
             // ribbonControl1
             // 
             ribbonControl1.ExpandCollapseItem.Id = 0;
-            ribbonControl1.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbonControl1.ExpandCollapseItem, btnYeniUye, btnGuncelle, btnSil });
+            ribbonControl1.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbonControl1.ExpandCollapseItem, btnYeniUye, btnGuncelle, btnSil, btnUyelikler });
             ribbonControl1.Location = new Point(0, 0);
-            ribbonControl1.MaxItemId = 4;
+            ribbonControl1.MaxItemId = 5;
             ribbonControl1.Name = "ribbonControl1";
             ribbonControl1.Pages.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPage[] { ribbonPage1 });
             ribbonControl1.Size = new Size(917, 158);
@@ -105,8 +106,18 @@
             ribbonPageGroup1.ItemLinks.Add(btnYeniUye);
             ribbonPageGroup1.ItemLinks.Add(btnGuncelle);
             ribbonPageGroup1.ItemLinks.Add(btnSil);
+            ribbonPageGroup1.ItemLinks.Add(btnUyelikler);
             ribbonPageGroup1.Name = "ribbonPageGroup1";
             ribbonPageGroup1.Text = "İşlemler";
+            // 
+            // btnUyelikler
+            // 
+            btnUyelikler.Caption = "Üyelikler";
+            btnUyelikler.Id = 4;
+            btnUyelikler.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnUyelikler.ImageOptions.SvgImage");
+            btnUyelikler.Name = "btnUyelikler";
+            btnUyelikler.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnUyelikler.ItemClick += btnUyelikler_ItemClick;
             // 
             // Form1
             // 
@@ -134,5 +145,6 @@
         private DevExpress.XtraBars.BarButtonItem btnYeniUye;
         private DevExpress.XtraBars.BarButtonItem btnGuncelle;
         private DevExpress.XtraBars.BarButtonItem btnSil;
+        private DevExpress.XtraBars.BarButtonItem btnUyelikler;
     }
 }

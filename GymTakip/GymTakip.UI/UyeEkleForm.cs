@@ -18,7 +18,7 @@ namespace GymTakip.UI
         {
             InitializeComponent();
         }
-
+      
         public UyeEkleForm(Uye uye) : this()
         {
             _duzenlenecek = uye;
