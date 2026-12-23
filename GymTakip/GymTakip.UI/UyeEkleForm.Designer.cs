@@ -212,7 +212,7 @@
             cmbHedef.Location = new Point(130, 340);
             cmbHedef.Name = "cmbHedef";
             cmbHedef.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
-            cmbHedef.Properties.Items.AddRange(new object[] { "Kilo vermek", "Kas kazanmak ", "Formda kalmak" });
+            cmbHedef.Properties.Items.AddRange(new object[] { "Kilo vermek", "Kas kazanmak", "Formda kalmak" });
             cmbHedef.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor;
             cmbHedef.Size = new Size(200, 20);
             cmbHedef.TabIndex = 19;
