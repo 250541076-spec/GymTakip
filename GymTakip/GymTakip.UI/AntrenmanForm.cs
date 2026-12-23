@@ -26,10 +26,22 @@ namespace GymTakip.UI
             memSonuc.Properties.ReadOnly = true;
         }
 
-            private async void btnOner_Click(object sender, EventArgs e)
+        private async void btnOner_Click(object sender, EventArgs e)
         {
-            IAntrenmanOnerici onerici = new YedekOnerici();
-            memSonuc.Text = await onerici.OnerAsync(_uye);
+            btnOner.Enabled = false;
+            memSonuc.Text = "Antrenörün programını hazırlıyor...";
+            try
+            {
+                IAntrenmanOnerici onerici = new GeminiOnerici();
+                memSonuc.Text = await onerici.OnerAsync(_uye);
+            }
+            catch (Exception ex)
+            {
+                IAntrenmanOnerici yedek = new YedekOnerici();
+                memSonuc.Text = await yedek.OnerAsync(_uye) + Environment.NewLine +
+                    "(Yapay zekâya ulaşılamadı, yedek öneri: " + ex.Message + ")";
+            }
+            btnOner.Enabled = true;
         }
     }
 }

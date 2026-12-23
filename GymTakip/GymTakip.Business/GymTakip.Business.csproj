@@ -7,6 +7,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Google.GenAI" Version="2.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\GymTakip.DataAccess\GymTakip.DataAccess.csproj" />
     <ProjectReference Include="..\GymTakip.Entities\GymTakip.Entities.csproj" />
   </ItemGroup>
