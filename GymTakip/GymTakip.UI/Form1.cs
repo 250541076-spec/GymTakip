@@ -29,6 +29,13 @@ namespace GymTakip.UI
             gridView1.Columns["Ad"].VisibleIndex = 0;
             gridView1.Columns["Soyad"].VisibleIndex = 1;
             gridView1.Columns["Telefon"].VisibleIndex = 2;
+            // Sütunlar içindeki yazıya göre genişlesin
+            Shown += (s, e) => gridView1.BestFitColumns();
+            gridView1.DataSourceChanged += (s, e) => gridView1.BestFitColumns();
+
+            // Önizleme ve PDF yatay sayfa olsun
+            gridView1.PrintInitialize += (s, e) =>
+                ((DevExpress.XtraPrinting.PrintingSystemBase)e.PrintingSystem).PageSettings.Landscape = true;
         }
 
 
