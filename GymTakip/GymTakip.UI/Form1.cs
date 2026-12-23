@@ -104,5 +104,17 @@ namespace GymTakip.UI
                 XtraMessageBox.Show("Excel kaydedildi.");
             }
         }
+
+        private void btnAntrenman_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
+        {
+            var uye = gridView1.GetFocusedRow() as Uye;
+            if (uye == null)
+            {
+                XtraMessageBox.Show("Önce tablodan bir üye seçin.");
+                return;
+            }
+
+            new AntrenmanForm(uye).ShowDialog();
+        }
     }
 }

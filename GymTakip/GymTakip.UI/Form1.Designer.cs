@@ -42,6 +42,7 @@
             ribbonPage1 = new DevExpress.XtraBars.Ribbon.RibbonPage();
             ribbonPageGroup1 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
             ribbonPageGroup2 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
+            btnAntrenman = new DevExpress.XtraBars.BarButtonItem();
             ((System.ComponentModel.ISupportInitialize)gridControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ribbonControl1).BeginInit();
@@ -65,9 +66,9 @@
             // ribbonControl1
             // 
             ribbonControl1.ExpandCollapseItem.Id = 0;
-            ribbonControl1.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbonControl1.ExpandCollapseItem, btnYeniUye, btnGuncelle, btnSil, btnUyelikler, btnOnizle, btnPdf, btnExcel });
+            ribbonControl1.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbonControl1.ExpandCollapseItem, btnYeniUye, btnGuncelle, btnSil, btnUyelikler, btnOnizle, btnPdf, btnExcel, btnAntrenman });
             ribbonControl1.Location = new Point(0, 0);
-            ribbonControl1.MaxItemId = 8;
+            ribbonControl1.MaxItemId = 9;
             ribbonControl1.Name = "ribbonControl1";
             ribbonControl1.Pages.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPage[] { ribbonPage1 });
             ribbonControl1.Size = new Size(917, 158);
@@ -147,6 +148,7 @@
             ribbonPageGroup1.ItemLinks.Add(btnGuncelle);
             ribbonPageGroup1.ItemLinks.Add(btnSil);
             ribbonPageGroup1.ItemLinks.Add(btnUyelikler);
+            ribbonPageGroup1.ItemLinks.Add(btnAntrenman);
             ribbonPageGroup1.Name = "ribbonPageGroup1";
             ribbonPageGroup1.Text = "İşlemler";
             // 
@@ -156,7 +158,16 @@
             ribbonPageGroup2.ItemLinks.Add(btnPdf);
             ribbonPageGroup2.ItemLinks.Add(btnExcel);
             ribbonPageGroup2.Name = "ribbonPageGroup2";
-            ribbonPageGroup2.Text = "ribbonPageGroup2";
+            ribbonPageGroup2.Text = "Dışa Aktar";
+            // 
+            // btnAntrenman
+            // 
+            btnAntrenman.Caption = "Antrenman Öner";
+            btnAntrenman.Id = 8;
+            btnAntrenman.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnAntrenman.ImageOptions.SvgImage");
+            btnAntrenman.Name = "btnAntrenman";
+            btnAntrenman.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnAntrenman.ItemClick += btnAntrenman_ItemClick;
             // 
             // Form1
             // 
@@ -189,5 +200,6 @@
         private DevExpress.XtraBars.BarButtonItem btnPdf;
         private DevExpress.XtraBars.BarButtonItem btnExcel;
         private DevExpress.XtraBars.Ribbon.RibbonPageGroup ribbonPageGroup2;
+        private DevExpress.XtraBars.BarButtonItem btnAntrenman;
     }
 }

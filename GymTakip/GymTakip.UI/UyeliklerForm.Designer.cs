@@ -119,7 +119,7 @@
             ribbonPageGroup2.ItemLinks.Add(btnPdf);
             ribbonPageGroup2.ItemLinks.Add(btnExcel);
             ribbonPageGroup2.Name = "ribbonPageGroup2";
-            ribbonPageGroup2.Text = "ribbonPageGroup2";
+            ribbonPageGroup2.Text = "Dışa Aktar";
             // 
             // gridControl1
             // 
