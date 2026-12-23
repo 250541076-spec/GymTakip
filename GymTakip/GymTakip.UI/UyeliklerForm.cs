@@ -22,6 +22,7 @@ namespace GymTakip.UI
         private void TabloyuDuzenle()
         {
             gridView1.OptionsBehavior.Editable = false;
+            gridView1.GroupPanelText = "Gruplamak için bir sütun başlığını buraya sürükleyin";
             gridView1.OptionsView.EnableAppearanceEvenRow = true;
             gridView1.OptionsDetail.EnableMasterViewMode = false;
 

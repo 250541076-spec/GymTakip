@@ -39,10 +39,10 @@
             btnOnizle = new DevExpress.XtraBars.BarButtonItem();
             btnPdf = new DevExpress.XtraBars.BarButtonItem();
             btnExcel = new DevExpress.XtraBars.BarButtonItem();
+            btnAntrenman = new DevExpress.XtraBars.BarButtonItem();
             ribbonPage1 = new DevExpress.XtraBars.Ribbon.RibbonPage();
             ribbonPageGroup1 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
             ribbonPageGroup2 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
-            btnAntrenman = new DevExpress.XtraBars.BarButtonItem();
             ((System.ComponentModel.ISupportInitialize)gridControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ribbonControl1).BeginInit();
@@ -136,6 +136,15 @@
             btnExcel.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             btnExcel.ItemClick += btnExcel_ItemClick;
             // 
+            // btnAntrenman
+            // 
+            btnAntrenman.Caption = "Antrenman Öner";
+            btnAntrenman.Id = 8;
+            btnAntrenman.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnAntrenman.ImageOptions.SvgImage");
+            btnAntrenman.Name = "btnAntrenman";
+            btnAntrenman.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
+            btnAntrenman.ItemClick += btnAntrenman_ItemClick;
+            // 
             // ribbonPage1
             // 
             ribbonPage1.Groups.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPageGroup[] { ribbonPageGroup1, ribbonPageGroup2 });
@@ -160,15 +169,6 @@
             ribbonPageGroup2.Name = "ribbonPageGroup2";
             ribbonPageGroup2.Text = "Dışa Aktar";
             // 
-            // btnAntrenman
-            // 
-            btnAntrenman.Caption = "Antrenman Öner";
-            btnAntrenman.Id = 8;
-            btnAntrenman.ImageOptions.SvgImage = (DevExpress.Utils.Svg.SvgImage)resources.GetObject("btnAntrenman.ImageOptions.SvgImage");
-            btnAntrenman.Name = "btnAntrenman";
-            btnAntrenman.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
-            btnAntrenman.ItemClick += btnAntrenman_ItemClick;
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(6F, 13F);
@@ -178,7 +178,8 @@
             Controls.Add(ribbonControl1);
             Name = "Form1";
             Ribbon = ribbonControl1;
-            Text = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "GymTakip - Üye Takip Sistemi";
             ((System.ComponentModel.ISupportInitialize)gridControl1).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).EndInit();
             ((System.ComponentModel.ISupportInitialize)ribbonControl1).EndInit();
