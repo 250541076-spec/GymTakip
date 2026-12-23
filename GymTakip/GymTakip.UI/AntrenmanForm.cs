@@ -35,13 +35,15 @@ namespace GymTakip.UI
                 IAntrenmanOnerici onerici = new GeminiOnerici();
                 memSonuc.Text = await onerici.OnerAsync(_uye);
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 IAntrenmanOnerici yedek = new YedekOnerici();
                 memSonuc.Text = await yedek.OnerAsync(_uye) + Environment.NewLine +
-                    "(Yapay zekâya ulaşılamadı, yedek öneri: " + ex.Message + ")";
+                    "(Yapay zekâya şu an ulaşılamadı, bu yedek öneridir.)";
             }
             btnOner.Enabled = true;
+            memSonuc.SelectionStart = 0;
+            memSonuc.ScrollToCaret();
         }
     }
 }

@@ -44,14 +44,16 @@
             // 
             // memSonuc
             // 
+            memSonuc.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             memSonuc.Location = new Point(20, 50);
             memSonuc.Name = "memSonuc";
-            memSonuc.Size = new Size(540, 290);
+            memSonuc.Size = new Size(740, 540);
             memSonuc.TabIndex = 1;
             // 
             // btnOner
             // 
-            btnOner.Location = new Point(20, 355);
+            btnOner.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            btnOner.Location = new Point(20, 605);
             btnOner.Name = "btnOner";
             btnOner.Size = new Size(120, 30);
             btnOner.TabIndex = 2;
@@ -62,7 +64,7 @@
             // 
             AutoScaleDimensions = new SizeF(6F, 13F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(598, 418);
+            ClientSize = new Size(798, 668);
             Controls.Add(btnOner);
             Controls.Add(memSonuc);
             Controls.Add(lblUye);
