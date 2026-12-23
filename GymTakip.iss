@@ -4,6 +4,7 @@ AppVersion=1.0
 DefaultDirName={autopf}\GymTakip
 PrivilegesRequired=lowest
 DisableProgramGroupPage=yes
+DisableDirPage=no
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=C:\Projeler\kurulum
